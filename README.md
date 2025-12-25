@@ -1,5 +1,14 @@
 # Projet Data Lakehouse – Analyse des Ventes de Vélos
 
+Projet réalisé par :
+
+* Riabi Ghada 
+* Cherif Chayma
+* Abidi Wiem
+
+Module : Écosystème Distribué
+Année universitaire : 2025–2026
+
 ## 1. Contexte
 
 Notre client est un grand distributeur de vélos. Depuis la pandémie, les ventes ont fortement augmenté. Pour piloter l’activité, l’entreprise souhaite mettre en place une plateforme analytique moderne basée sur un Data Lakehouse.
